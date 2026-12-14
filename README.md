@@ -30,7 +30,7 @@ Here are some ideas to get you started:
                                *####****###***=====-==+++***+**+#####                Languages.Human: .... English, Hindi, Sanskrit
                                 ####*+====+++=+++=====++++===+++*####                
                                **###++++####++=++====+++*++==*==+####                Hobbies.Software: ... Web, App, Open Source, Machine Learning
-                                 ##*=+**==*+*++++====++*=##=-#+==###                 Hobbies.Hardware: ... Electronics
+                                 ##*=+**==*+*++++====++*=##=-#+==###                 Hobbies.Hardware: ... Electronics, Biology
                                 =*#==++++++++===+======++++++====##=                 
                                 ++#===========+==----=--=========#*=-                - Contact -
                                 +=*===========-=------=---------=#==                 Email: .............. ankushky21@gmail.com
